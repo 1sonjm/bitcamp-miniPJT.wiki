@@ -1,1 +1,1 @@
-Welcome to the bitcamp-miniPJT wiki!
+프로젝트 진행전 교육용 Project
