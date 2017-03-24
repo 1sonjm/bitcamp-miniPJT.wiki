@@ -13,4 +13,5 @@
 * [Jackson](https://github.com/FasterXML/jackson)
 >
 JSON의 훌륭한 전달방식은 다양한 Data를 전송함에 문제가 없었지만
-그 Data를 parsing & generating 할때 
+그 Data를 parsing & generating 할때 복잡한 일련의 과정을 반복해야하기에
+대신하여 내부적으로 처리해주는 기능을 제공한다
