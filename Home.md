@@ -4,8 +4,8 @@
 >
 # 04.Model2MVCShop(Business Logic,MyBatis Spring)
 >
-* [mybatisFramework](https://github.com/1sonjm/bitcamp-miniPJT/wiki/mybatisFramework)와
-[SpringFramework](https://github.com/1sonjm/bitcamp-miniPJT/wiki/SpringFramework)등을 모두 사용하여 
+* [mybatisFramework](https://github.com/1sonjm/bitcamp-miniPJT/wiki/Framework#mybatisFramework)와
+[SpringFramework](https://github.com/1sonjm/bitcamp-miniPJT/wiki/Framework#springframework)등을 모두 사용하여 
 [MVC2](https://github.com/1sonjm/bitcamp-miniPJT/wiki/MVC2)를 구현
 >
 # 05.Model2MVCShop(AOP,Transaction)
