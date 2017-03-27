@@ -1,6 +1,28 @@
-* 03 -> MVC2 기반 기초 mini project
-* 04 -> mybatisFramework와 SpringFramework등을 모두 사용하여 MVC2를 구현
-* 05 -> AOP 적용, Transaction을 통한 propagation 개념 확립
-* 06 -> ??
-* 07 -> uri 패턴이 *.do에서 다양한 뷰를 지원하기 위해 /app/* 그리고 다시 /*으로 변경됨
-* 08 -> 기존 서버 기능들을 유지/활용하여 다양한 화면(Android,ios 등)을 지원하기위한 Restful System 구성
+# 03.Model2MVCShop(EL,JSTL)
+>
+* [MVC2](https://github.com/1sonjm/bitcamp-miniPJT/wiki/MVC2) 기반 기초 mini project
+>
+# 04.Model2MVCShop(Business Logic,MyBatis Spring)
+>
+* [mybatisFramework](https://github.com/1sonjm/bitcamp-miniPJT/wiki/mybatisFramework)와
+[SpringFramework](https://github.com/1sonjm/bitcamp-miniPJT/wiki/SpringFramework)등을 모두 사용하여 
+[MVC2](https://github.com/1sonjm/bitcamp-miniPJT/wiki/MVC2)를 구현
+>
+# 05.Model2MVCShop(AOP,Transaction)
+>
+* [AOP](https://github.com/1sonjm/bitcamp-miniPJT/wiki/AOP) 적용, 
+[Transaction](https://github.com/1sonjm/bitcamp-miniPJT/wiki/Transaction)을 통한 propagation 개념 확립
+>
+# 06.Model2MVCShop(Presentation+BusinessLogic)
+>
+* springFramework의 web모듈중 [annotaion](https://github.com/1sonjm/bitcamp-miniPJT/wiki/annotaion)을
+사용하여 기존의 controller의 action들을 모듈화하여 하나의 컨트롤러로 요약함
+>
+# 07.Model2MVCShop(URI,pattern)
+>
+* uri 패턴이 .do에서 다양한 뷰를 지원하기 위해 /app/ 그리고 다시 /*으로 변경됨
+>
+# 08.Model2MVCShop(RestFul Client & Server)
+>
+* 기존 서버 기능들을 유지/활용하여 다양한 화면(Android,ios 등)을 지원하기위한
+[Restful System](https://github.com/1sonjm/bitcamp-miniPJT/wiki/Restful-System) 구성
