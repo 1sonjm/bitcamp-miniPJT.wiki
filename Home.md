@@ -26,3 +26,8 @@
 >
 * 기존 서버 기능들을 유지/활용하여 다양한 화면(Android,ios 등)을 지원하기위한
 [Restful System](https://github.com/1sonjm/bitcamp-miniPJT/wiki/Restful-System) 구성
+>
+# 09.Model2MVCShop(jQuery)
+>
+* JavaScript Framework인 jQuery를 이용하여 jsp의 dynamic content와 static content의 coupling을 낮추고
+동적 UI구성의 편의성을 높임
