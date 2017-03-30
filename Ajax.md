@@ -12,3 +12,6 @@ JavaScript를 캡슐화한 jQuery를 사용하여서
 
 
 기존에는 xml을 사용했지만 최근엔 JSON을 이용한다.
+
+![기존webApplication과 차이](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Ajax-vergleich-en.svg/585px-Ajax-vergleich-en.svg.png)
+![synchronous & asynchronous](http://adaptivepath.org/uploads/archive/images/publications/essays/ajax-fig2_small.png?timestamp=1490836612690)
