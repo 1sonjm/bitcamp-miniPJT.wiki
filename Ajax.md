@@ -1,7 +1,8 @@
 # Ajax(Asynchronous JavaScript And XML)
 [w3School](https://www.w3schools.com/xml/ajax_intro.asp),[wikipedia](https://en.wikipedia.org/wiki/Ajax_(programming))
 
-
++ ㅁㅁㅁ
+- ㅇㅇㅇ
 * 기존 웹과 데이터가 교환되는 구조 비교
 ![기존webApplication과 차이](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Ajax-vergleich-en.svg/585px-Ajax-vergleich-en.svg.png)
 
