@@ -1,13 +1,14 @@
 # Ajax(Asynchronous JavaScript And XML)
 [w3School](https://www.w3schools.com/xml/ajax_intro.asp),[wikipedia](https://en.wikipedia.org/wiki/Ajax_(programming))
 >
-일반적인 web application과 마찬가지로 httpRequest를 통해 요청하지만
-그 요청의 header를 임의적으로 만들어주어야 한다
+일반적인 web application과 마찬가지로 httpRequest를 통해 요청하지만 그 요청의 header를 임의적으로 만들어주어야 한다.
+
 Ajax는 client가 javascript로 call했을때 xml서버를 같이 거치거나 xml서버만을 거치게 된다.
-또한 반환값으로 html외에 xml,javascript data를 전달해주고
-그 값을 client가 Ajax engine을 거쳐서 html과 css data를 응답해준다
-그리고 받은 값을 동적으로 변경시켜주기위해 JavaScript를 사용했지만
-JavaScript를 캡슐화한 jQuery를 사용하여서
+
+또한 반환값으로 html외에 xml,javascript data를 전달해주고 그 값을 client가 Ajax engine을 거쳐서 html과 css data를 응답해준다.
+
+그리고 받은 값을 동적으로 변경시켜주기위해 JavaScript를 사용했지만 JavaScript를 캡슐화한 jQuery를 사용하여서
+
 페이지 이동을 통한 전환이 아닌 변경하고자 하는 일부외엔 유지한채 변경할수있다.
 ![기존webApplication과 차이](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Ajax-vergleich-en.svg/585px-Ajax-vergleich-en.svg.png)
 
