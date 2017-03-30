@@ -16,3 +16,5 @@
 ![synchronous & asynchronous](http://adaptivepath.org/uploads/archive/images/publications/essays/ajax-fig2_small.png?timestamp=1490836612690)
 >흐름이 동기화 되어 요청을 하더라도 그에 따른 모든 HTML과 css들이 구성되어
 >전달되길 기다리는게 아닌 비동기적으로 부분만 load할 수 있는 것 이다.
+
+4단계에 걸쳐서 callback function을 지정해준다(request.status로 확인가능)
