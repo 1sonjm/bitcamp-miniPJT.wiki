@@ -9,9 +9,9 @@ Ajax는 client가 javascript로 call했을때 xml서버를 같이 거치거나 x
 그리고 받은 값을 동적으로 변경시켜주기위해 JavaScript를 사용했지만
 JavaScript를 캡슐화한 jQuery를 사용하여서
 페이지 이동을 통한 전환이 아닌 변경하고자 하는 일부외엔 유지한채 변경할수있다.
-
-
-기존에는 xml을 사용했지만 최근엔 JSON을 이용한다.
-
 ![기존webApplication과 차이](https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Ajax-vergleich-en.svg/585px-Ajax-vergleich-en.svg.png)
+기존에는 xml을 사용했지만 최근엔 JSON을 이용한다.
+>
+따라서 흐름이 동기화 되어 요청을 하더라도 그에 따른 모든 HTML과 css들이 구성되어
+전달되길 기다리는게 아닌 비동기적으로 부분만 load할 수 있는것이다.
 ![synchronous & asynchronous](http://adaptivepath.org/uploads/archive/images/publications/essays/ajax-fig2_small.png?timestamp=1490836612690)
