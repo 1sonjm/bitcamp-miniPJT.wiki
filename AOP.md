@@ -9,5 +9,5 @@ OOP만으로 개발을 할시 연결되는 대상에게 관여되는 부분을 �
 - 정보은닉(encapsulation), 추상화(Abstraction), 상속(inheritance), 다형성(Polymorphism)의 개념을 보유
 - 객체라는 요소로 실제 세상을 추상화하여 컴퓨터 시스템으로 구현하고자 하는 방향성
 - 객체를 추상화하고 나온 것 을 캡슐화(encapsulation)한 뒤, 구체화(Specialization)와 일반화(Generaliztion)를 통해 계층구조(hierarchy)를 형성한 클래스인
-  Bean과 Application을 상속과 인스턴스화를 통해 다형성을 가지게되도록 하는 프로그래밍 방법론
+  Bean과 Application을 상속(inheritance)또는 구현(implementations)하고 인스턴스화를 통해 다형성을 가지게되도록 하는 프로그래밍 방법론
 - 재사용성+확장성을 위한 인터페이스(interface)를 통한 구현 방식
