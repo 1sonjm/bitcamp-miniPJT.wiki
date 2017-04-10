@@ -27,72 +27,72 @@
 
 
 
-`    // XMLHttpRequest Object GET`
-    `var request = null;`
-    	`try{`
-    		`request = new XMLHttpRequest();`
-    		`//Debug..`
-    		`//alert ("XMLHttpRequest() 로 request instancet생성완료");`
-    	`}catch(trymicrosoft){`
-    		`try{`
-    			`request = new ActiveXObject("Msxml2.XMLHTTP");`
-    			`//Debug..`
-    			`//alert ("ActiveXObject(Msxml2.XMLHTTP) 로 request instancet생성완료");`
-    		`}catch(othermicrosoft){`
-    			`try{`
-    				`request =new ActiveXObject("Microsoft.XMLHTTP");`
-    				`//Debug..`
-    				`//alert ("new ActiveXObject(Microsoft.XMLHTTP) 로 request instancet생성완료");`
-    			`}catch(failed){`
-    				`request = null;`
-    			`}`
-    		`}`
-    	`}`
+`    // XMLHttpRequest Object GET
+    var request = null;
+    	try{
+    		request = new XMLHttpRequest();
+    		//Debug..
+    		//alert ("XMLHttpRequest() 로 request instancet생성완료");
+    	}catch(trymicrosoft){
+    		try{
+    			request = new ActiveXObject("Msxml2.XMLHTTP");
+    			//Debug..
+    			//alert ("ActiveXObject(Msxml2.XMLHTTP) 로 request instancet생성완료");
+    		}catch(othermicrosoft){
+    			try{
+    				request =new ActiveXObject("Microsoft.XMLHTTP");
+    				//Debug..
+    				//alert ("new ActiveXObject(Microsoft.XMLHTTP) 로 request instancet생성완료");
+    			}catch(failed){
+    				request = null;
+    			}
+    		}
+    	}
 	
-    	`if( request == null ){`
-    		`alert ("request객체 생성시 error 발생함.");`
-    	`}`
+    	if( request == null ){
+    		alert ("request객체 생성시 error 발생함.");
+    	}
 
 
-    `//phone 번호를 server로 GET 방식 전송 function    `
-    `function getCustomerInfo(){`
-    	`var phone = document.getElementById("phone").value;`
-    	`var url ="02afterAjax-orderServer.jsp?phone="+phone;`
-    	`//Debug..`
-    	`//alert(url);`
+    //phone 번호를 server로 GET 방식 전송 function    
+    function getCustomerInfo(){
+    	var phone = document.getElementById("phone").value;
+    	var url ="02afterAjax-orderServer.jsp?phone="+phone;
+    	//Debug..
+    	//alert(url);
 	
-    	`//request GET 방식 , 해당url , 비동기로 연결할 것을 결정 : 연결초기화`
-    	`request.open("GET",url,true);`
+    	//request GET 방식 , 해당url , 비동기로 연결할 것을 결정 : 연결초기화
+    	request.open("GET",url,true);
 
-    	`//updatePage()호출 지정(Call Back function 지정)			`
-    	`request.onreadystatechange =  updatePage;`
+    	//updatePage()호출 지정(Call Back function 지정)			
+    	request.onreadystatechange =  updatePage;
 	
-    	`//request : GET`
-    	`request.send(null);`
-    `}`
+    	//request : GET
+    	request.send(null);
+    }
 
-    `//Call Back Method `
-    `function updatePage(){`
+    //Call Back Method 
+    function updatePage(){
 	
-    	`if(request.readyState == 4){`
-    		`//상태코드 200확인`
-    		`if(request.status == 200){`
-    			`var value = request.responseText;`
-    			`// 공백문자제거 `
-    			`var customerAddress =  trim(value);`
+    	if(request.readyState == 4){
+    		//상태코드 200확인
+    		if(request.status == 200){
+    			var value = request.responseText;
+    			// 공백문자제거 
+    			var customerAddress =  trim(value);
 			
-    			`//Debug..`
-    			`alert("Server에서 받은 내용 : \n"+customerAddress);`
+    			//Debug..
+    			alert("Server에서 받은 내용 : \n"+customerAddress);
 			
-    			`//server 에서 전송받은 주소 html에 적용`
-    			`document.getElementById("address").value = "\n"+customerAddress;`
-    		`}else{`
-    			`alert("에러 발생 : "+request.status);`
-    		`}`
-    	`} `
-    `}`
+    			//server 에서 전송받은 주소 html에 적용
+    			document.getElementById("address").value = "\n"+customerAddress;
+    		}else{
+    			alert("에러 발생 : "+request.status);
+    		}
+    	} 
+    }
 
-    `//trim 정의 Function`
-    `function trim(str) {  `
-  		`return str.replace(/^\s\s*/, '').replace(/\s\s*$/, '');  `
-  `}`
+    //trim 정의 Function
+    function trim(str) {  
+  		return str.replace(/^\s\s*/, '').replace(/\s\s*$/, '');  
+  }`
