@@ -43,8 +43,43 @@
     		}
     	}
 2.open(method,url,동기화T/F) 를 통한 연결
+
+    	//request GET 방식 , 해당url , 비동기로 연결할 것을 결정 : 연결초기화
+    	request.open("GET",url,true);
+
 3.callback function 지정
+
+    	//updatePage()호출 지정(Call Back function 지정)			
+    	request.onreadystatechange =  updatePage;
+
 4.send(data) -> request 실행
+
+    	//request : GET
+    	request.send(null);
+
 -get은 head에 post는 body에 내용이 들어가기에 null / data를 넣어야함
+
 5.callback function 실행
+
+    //Call Back Method 
+    function updatePage(){
+	
+    	if(request.readyState == 4){
+    		//상태코드 200확인
+    		if(request.status == 200){
+    			var value = request.responseText;
+    			// 공백문자제거 
+    			var customerAddress =  trim(value);
+			
+    			//Debug..
+    			alert("Server에서 받은 내용 : \n"+customerAddress);
+			
+    			//server 에서 전송받은 주소 html에 적용
+    			document.getElementById("address").value = "\n"+customerAddress;
+    		}else{
+    			alert("에러 발생 : "+request.status);
+    		}
+    	} 
+    }
+
 
