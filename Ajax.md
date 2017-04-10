@@ -25,6 +25,8 @@
 -get은 head에 post는 body에 내용이 들어가기에 null / data를 넣어야함
 5.callback function 실행
 
+
+
 >// XMLHttpRequest Object GET
 >var request = null;
 >	try{
