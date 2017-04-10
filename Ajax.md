@@ -18,7 +18,10 @@
 >전달되길 기다리는게 아닌 비동기적으로 부분만 load할 수 있는 것 이다.
 
 * ajax 연결 방식
+
+
 1.xmlHttpRequest 생성
+
     var request = null;
     	try{
     		request = new XMLHttpRequest();
