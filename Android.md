@@ -3,7 +3,8 @@ Action + Data
 
 # Thread
 >
-![thread architecture](https://realm.io/assets/img/news/kr/android-thread-looper-handler.png?format=png)
+![출처:https://news.realm.io/kr/news/android-thread-looper-handler/](https://realm.io/assets/img/news/kr/android-thread-looper-handler.png?format=png)
+
 ### [daemon thread](https://www.javatpoint.com/daemon-thread)
 다른 thread를 지원하기위한 목적으로만 사용되는 thread
 
